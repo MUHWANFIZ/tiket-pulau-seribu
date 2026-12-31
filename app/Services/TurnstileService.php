@@ -21,7 +21,7 @@ class TurnstileService
     public function verify(Request $request, string $expectedAction): bool
     {
         if (! $this->isEnabled()) {
-            return true;
+            return ! app()->environment('production');
         }
 
         $token = $request->input('cf-turnstile-response');
