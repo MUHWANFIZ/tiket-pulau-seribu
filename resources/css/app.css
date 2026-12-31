@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    --color-navy: #060B18;
+    --color-navy-elevated: #0E1629;
+
+    --color-brand-yellow: #F5E11B;
+    --color-brand-hover: #E0CC0F;
+
+    --color-seat-booked: #E53935;
+    --color-seat-available: #F5E11B;
+
+    --color-text-light: #FFFFFF;
+    --color-text-dark: #060B18;
+    --color-text-muted: #94A3B8;
+}
